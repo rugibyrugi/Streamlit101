@@ -34,12 +34,12 @@ st.divider()
 st.write("Something")
 st.write("-----------------")
 
-df = pd.read_csv("world-athletics_all-time-top-lists.csv")
-st.dataframe(df.head())
+#df = pd.read_csv("world-athletics_all-time-top-lists.csv")
+#st.dataframe(df.head())
 
-st.subheader("Editable dataframe")
-edited_df = st.data_editor(df)
-st.dataframe(edited_df.head())
+#st.subheader("Editable dataframe")
+#edited_df = st.data_editor(df)
+#st.dataframe(edited_df.head())
 
 metric("Temperature", "28°C", "3 °C")
 metric("Humidity", "65%", "-5%")
